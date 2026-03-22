@@ -1,0 +1,5 @@
+if (rs.next()) chỉ xử lý được 1 dòng
+
+while (rs.next()) mới xử lý được nhiều dòng, phù hợp với yêu cầu “in danh sách”
+
+sau mỗi lần gọi next(), con trỏ ResultSet sẽ tiến xuống 1 bản ghi

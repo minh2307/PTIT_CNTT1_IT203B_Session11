@@ -1,0 +1,13 @@
+Khởi tạo kết nối liên tục mà không đóng gây:
+
+rò rỉ tài nguyên
+
+quá tải database
+
+giảm hiệu năng
+
+phát sinh lỗi Communications link failure
+
+có thể làm hệ thống bệnh viện ngừng hoạt động
+
+Với hệ thống y tế 24/7, đây là lỗi nghiêm trọng vì ảnh hưởng trực tiếp đến việc truy xuất hồ sơ bệnh nhân và quy trình điều trị.

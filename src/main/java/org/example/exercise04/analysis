@@ -1,0 +1,1 @@
+Khi câu lệnh SQL được nối chuỗi trực tiếp với dữ liệu đầu vào, người dùng có thể chèn thêm biểu thức SQL độc hại. Ví dụ, nếu nhập ' OR '1'='1 thì câu lệnh sẽ trở thành WHERE patient_id = '' OR '1'='1'. Vì biểu thức '1'='1' luôn đúng, nên toàn bộ mệnh đề WHERE luôn đúng do quy tắc A OR TRUE = TRUE. Kết quả là truy vấn trả về toàn bộ dữ liệu thay vì chỉ một bản ghi mong muốn.
